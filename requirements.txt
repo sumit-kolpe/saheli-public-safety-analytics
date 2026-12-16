@@ -1,0 +1,7 @@
+duckdb==2.0.0
+numpy==2.1.1
+pandas==3.0.2
+scikit-learn==1.8.0
+xgboost==3.4.1
+scipy==1.14.1
+threadpoolctl==3.6.0
